@@ -2,13 +2,13 @@
 
 The packaged sources, what each actually argues, and what it does not support. Every claim traceable to a source read in full or in the parts cited. **Do not cite anything on this page you have not confirmed in the PDF itself if a page number is load-bearing.** Page numbers marked "PDF p." refer to the page of the packaged file; journal page numbers are given where the article carries them.
 
-Sources live in `papers/`; Kahneman lives in `reference material/`.
+Sources live in `source-library/papers/`; Kahneman lives in `source-library/books/`. That directory is **not committed** — the PDFs are copyrighted. Full APA 7 citations are in `BIBLIOGRAPHY.md`, and every entry below carries a DOI, so any source can be re-obtained.
 
 ---
 
 ## 1. Kahneman (2011) — *Thinking, Fast and Slow*
 
-`reference material/Daniel Kahneman-Thinking, Fast and Slow .pdf`
+`source-library/books/Kahneman-2011-Thinking-Fast-and-Slow.pdf`
 
 **Type:** trade synthesis of an empirical literature. Popular summary — under the evidence protocol it does **not** override a primary research paper.
 
@@ -24,7 +24,7 @@ Sources live in `papers/`; Kahneman lives in `reference material/`.
 
 ## 2. Happé & Frith (2006) — the weak coherence account
 
-*The Weak Coherence Account: Detail-focused Cognitive Style in Autism Spectrum Disorders.* J Autism Dev Disord 36(1):5–25. `papers/HappFrith2006.JADD.pdf`
+*The Weak Coherence Account: Detail-focused Cognitive Style in Autism Spectrum Disorders.* J Autism Dev Disord 36(1):5–25. `source-library/papers/HappFrith2006.JADD.pdf`
 
 **Type:** review of over 50 empirical studies + theory revision.
 
@@ -42,7 +42,7 @@ Sources live in `papers/`; Kahneman lives in `reference material/`.
 
 ## 3. Mottron, Dawson, Soulières, Hubert & Burack (2006) — enhanced perceptual functioning
 
-*Enhanced Perceptual Functioning in Autism: An Update, and Eight Principles of Autistic Perception.* J Autism Dev Disord 36(1):27–43. `papers/Enhanced_Perceptual_Functioning_in_Autism_An_Updat.pdf`
+*Enhanced Perceptual Functioning in Autism: An Update, and Eight Principles of Autistic Perception.* J Autism Dev Disord 36(1):27–43. `source-library/papers/Enhanced_Perceptual_Functioning_in_Autism_An_Updat.pdf`
 
 **Type:** theoretical model + review, explicitly positioned **against** WCC.
 
@@ -64,7 +64,7 @@ Principles cited in this skill:
 
 ## 4. Mottron, Dawson & Soulières (2009) — savant perception
 
-*Enhanced perception in savant syndrome: patterns, structure and creativity.* Phil Trans R Soc B 364:1385–1391. `papers/rstb20080333.pdf`
+*Enhanced perception in savant syndrome: patterns, structure and creativity.* Phil Trans R Soc B 364:1385–1391. `source-library/papers/rstb20080333.pdf`
 
 **Type:** theoretical proposal extending EPF.
 
@@ -78,7 +78,7 @@ Principles cited in this skill:
 
 ## 5. Van de Cruys et al. (2014) — predictive coding / HIPPEA
 
-*Precise Minds in Uncertain Worlds: Predictive Coding in Autism.* Psychological Review 121(4):649–675. `papers/2014-VandeCruysetal-PsychRev-Precise_minds.pdf`
+*Precise Minds in Uncertain Worlds: Predictive Coding in Autism.* Psychological Review 121(4):649–675. `source-library/papers/2014-VandeCruysetal-PsychRev-Precise_minds.pdf`
 
 **Type:** unifying theoretical framework. Review + argument, not a new experiment.
 
@@ -94,7 +94,7 @@ Principles cited in this skill:
 
 ## 6. Ashwin & Brosnan (2019) — the Dual Process Theory of Autism
 
-*The Dual Process Theory of Autism*, in Morsanyi & Byrne (eds), *Thinking, Reasoning and Decision Making in Autism*, CRC Press. Accepted manuscript. `papers/revised_Ashwin_Brosnan_Chapter_Dual_Process_Theory_of_Autism.pdf` (cited by manuscript page)
+*The Dual Process Theory of Autism*, in Morsanyi & Byrne (eds), *Thinking, Reasoning and Decision Making in Autism*, CRC Press. Accepted manuscript. `source-library/papers/revised_Ashwin_Brosnan_Chapter_Dual_Process_Theory_of_Autism.pdf` (cited by manuscript page)
 
 **Type:** book chapter — theory statement plus a review of the authors' own studies.
 
@@ -117,7 +117,7 @@ Principles cited in this skill:
 
 ## 7. Brosnan, Lewton & Ashwin (2016) — the founding DPTA studies
 
-*Reasoning on the Autism Spectrum: A Dual Process Theory Account.* J Autism Dev Disord. DOI 10.1007/s10803-016-2742-4. `papers/ReasoningontheAutismSpectrum.pdf`
+*Reasoning on the Autism Spectrum: A Dual Process Theory Account.* J Autism Dev Disord. DOI 10.1007/s10803-016-2742-4. `source-library/papers/ReasoningontheAutismSpectrum.pdf`
 
 **Type:** empirical, two studies. Open access.
 
@@ -130,7 +130,7 @@ Principles cited in this skill:
 
 ## 8. Brosnan, Ashwin & Lewton (2017) — intuitive and reflective reasoning
 
-*Brief Report: Intuitive and Reflective Reasoning in Autism Spectrum Disorder.* J Autism Dev Disord. DOI 10.1007/s10803-017-3131-3. `papers/10.1007_s10803-017-3131-3.pdf`
+*Brief Report: Intuitive and Reflective Reasoning in Autism Spectrum Disorder.* J Autism Dev Disord. DOI 10.1007/s10803-017-3131-3. `source-library/papers/10.1007_s10803-017-3131-3.pdf`
 
 **Type:** empirical brief report. 26 adolescents and adults with ASD, 22 controls. CRT + index of general cognitive ability.
 
@@ -143,7 +143,7 @@ Principles cited in this skill:
 
 ## 9. Brosnan & Ashwin (2023) — reasoning style is context-sensitive
 
-*Thinking, fast and slow on the autism spectrum.* Autism 27(5):1245–1255. `papers/10.1177_13623613221132437.pdf`
+*Thinking, fast and slow on the autism spectrum.* Autism 27(5):1245–1255. `source-library/papers/10.1177_13623613221132437.pdf`
 
 **Type:** empirical, and the most important source for this skill's escalation policy.
 
@@ -161,7 +161,7 @@ Principles cited in this skill:
 
 ## 10. Ursino et al. (2022) — directed connectivity and autistic traits
 
-*Bottom-up vs. top-down connectivity imbalance in individuals with high-autistic traits: An electroencephalographic study.* Front Syst Neurosci 16:932128. `papers/fnsys-16-932128.pdf`
+*Bottom-up vs. top-down connectivity imbalance in individuals with high-autistic traits: An electroencephalographic study.* Front Syst Neurosci 16:932128. `source-library/papers/fnsys-16-932128.pdf`
 
 **Type:** empirical EEG study, **non-clinical** sample.
 
@@ -175,7 +175,7 @@ Principles cited in this skill:
 
 ## 11. Jin et al. (2020) — fair decision-making, and a contrary result
 
-*The fair decision-making of children and adolescents with high-functioning autism spectrum disorder from the perspective of dual-process theories.* BMC Psychiatry 20:152. `papers/s12888-020-02562-8.pdf`
+*The fair decision-making of children and adolescents with high-functioning autism spectrum disorder from the perspective of dual-process theories.* BMC Psychiatry 20:152. `source-library/papers/s12888-020-02562-8.pdf`
 
 **Type:** empirical. 31 HF-ASD and 38 TD children/adolescents, 6–16 years, ultimatum game (responder role only), BRIEF + Griffith empathy measure.
 
@@ -189,7 +189,7 @@ This is the clearest in-pack **disagreement** with the Dual Process Theory of Au
 
 ## 12. Joseph (1999) — a critique of core-deficit theorising
 
-*Neuropsychological Frameworks for Understanding Autism.* Int Rev Psychiatry 11(4):309–324. `papers/nihms4244.pdf`
+*Neuropsychological Frameworks for Understanding Autism.* Int Rev Psychiatry 11(4):309–324. `source-library/papers/nihms4244.pdf`
 
 **Type:** critical review.
 
@@ -203,7 +203,7 @@ Use this source whenever a request pushes toward one unified theory of autism. I
 
 ## 13. Baron-Cohen & Swettenham (1997) — theory of mind
 
-*Theory of Mind in Autism: Its Relationship to Executive Function and Central Coherence*, Ch. 41 in Cohen & Volkmar (eds), *Handbook of Autism*, 2nd edn, Wiley, pp. 880–893. `papers/Baron-Cohen_Swettenham_1997_Ch41_Theory_of_Mind.pdf`
+*Theory of Mind in Autism: Its Relationship to Executive Function and Central Coherence*, Ch. 41 in Cohen & Volkmar (eds), *Handbook of Autism and Pervasive Developmental Disorders*, 2nd edn, Wiley, pp. 880–893. `source-library/papers/Baron-Cohen_Swettenham_1997_Ch41_Theory_of_Mind.pdf`
 
 **Type:** review chapter.
 

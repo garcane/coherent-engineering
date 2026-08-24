@@ -1,6 +1,27 @@
+# Source PDFs — copyrighted journal articles and a full book.
+# Kept locally so the skill can be verified against its sources, never committed.
+# See BIBLIOGRAPHY.md for the full citation list.
+source-library/
+
+# OS cruft
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Scratch
 *.tmp
+*.bak
+*.log
+
+# Language runtimes
 __pycache__/
+*.py[cod]
 .venv/
+venv/
 node_modules/

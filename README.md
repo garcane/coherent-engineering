@@ -10,13 +10,20 @@ The skill is coding-first and generalist-capable. It also carries a cited eviden
 
 ```
 SKILL.md                        pipeline, domain routing, hard rules, safeguards
-references/
+BIBLIOGRAPHY.md                 APA 7 reference list for every source used
+references/                     the skill's own on-demand guidance files
   evidence-base.md              per-source register + disagreement register
   theory-map.md                 four dimensions, six frameworks, wording rules
   research-mode.md              evidence protocol, failure modes, eval examples
-papers/                         the 12 source PDFs
-reference material/             Kahneman, Thinking, Fast and Slow
+source-library/                 the source PDFs — local only, not committed
+  papers/                       the 12 journal articles and chapters
+  books/                        Kahneman (2011)
 ```
+
+Two folders here sound alike but are not: **`references/`** holds the skill's own
+guidance files and is committed; **`source-library/`** holds the copyrighted PDFs
+and is gitignored. `BIBLIOGRAPHY.md` carries the DOIs, so anyone cloning the repo
+can obtain the sources themselves.
 
 The repo root *is* the skill directory, so its name matters: it must stay
 `coherent-engineering` to match the `name:` in the SKILL.md frontmatter.
@@ -24,14 +31,15 @@ The repo root *is* the skill directory, so its name matters: it must stay
 ## Install
 
 Symlink or copy this folder into `~/.claude/skills/` (user-level) or `.claude/skills/`
-in a project. `papers/` and `reference material/` are source material, not part of
-the skill — drop them if you want a lighter install.
+in a project.
 
 ```bash
 cp -r coherent-engineering ~/.claude/skills/
 ```
 
 ## Sources
+
+Full APA 7 citations with DOIs are in [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md).
 
 | # | Source | Type |
 |---|---|---|
