@@ -9,19 +9,23 @@ The skill is coding-first and generalist-capable. It also carries a cited eviden
 ## Layout
 
 ```
-coherent-engineering/
-  SKILL.md                      pipeline, domain routing, hard rules, safeguards
-  references/
-    evidence-base.md            per-source register + disagreement register
-    theory-map.md               four dimensions, six frameworks, wording rules
-    research-mode.md            evidence protocol, failure modes, eval examples
+SKILL.md                        pipeline, domain routing, hard rules, safeguards
+references/
+  evidence-base.md              per-source register + disagreement register
+  theory-map.md                 four dimensions, six frameworks, wording rules
+  research-mode.md              evidence protocol, failure modes, eval examples
 papers/                         the 12 source PDFs
 reference material/             Kahneman, Thinking, Fast and Slow
 ```
 
+The repo root *is* the skill directory, so its name matters: it must stay
+`coherent-engineering` to match the `name:` in the SKILL.md frontmatter.
+
 ## Install
 
-Copy `coherent-engineering/` into `~/.claude/skills/` (user-level) or `.claude/skills/` in a project.
+Symlink or copy this folder into `~/.claude/skills/` (user-level) or `.claude/skills/`
+in a project. `papers/` and `reference material/` are source material, not part of
+the skill — drop them if you want a lighter install.
 
 ```bash
 cp -r coherent-engineering ~/.claude/skills/
